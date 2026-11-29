@@ -1,0 +1,21 @@
+{
+  "frames_read": 240,
+  "frames_processed": 240,
+  "wall_s": 22.52,
+  "fps": 10.66,
+  "latency_ms_p50": 652.4,
+  "latency_ms_p95": 965.2,
+  "latency_ms_max": 1243.6,
+  "fps_by_tenth": [
+    10.01,
+    10.24,
+    12.28,
+    11.95,
+    9.06,
+    13.01,
+    13.72,
+    10.25,
+    8.25,
+    10.35
+  ]
+}
