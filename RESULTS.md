@@ -4,7 +4,8 @@
 
 | Item | Value |
 |---|---|
-| CPU | 11th Gen Intel Core i3-1115G4 @ 3.00 GHz (2 cores, 4 logical cores) || GPU | None (CPU-only run) |
+| CPU | 11th Gen Intel Core i3-1115G4 @ 3.00 GHz (2 cores, 4 logical cores) |
+| GPU | None (CPU-only run) |
 | RAM | 7,991 MB |
 | OS | Windows 11 Home Single Language |
 | Python | 3.12.5 |
