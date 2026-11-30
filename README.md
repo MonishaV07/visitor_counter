@@ -1,5 +1,7 @@
 # Visitor Counter: CPU-Optimized
 
+**Demo video:** https://youtu.be/cTKw9t8FZH4
+
 YOLOv8n-face + ArcFace visitor counter, optimized for CPU-only machines and made crash-safe. The model weights, event schema, CLI flags and evaluator are unchanged.
 
 ## Hardware used for testing
